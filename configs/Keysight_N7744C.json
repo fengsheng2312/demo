@@ -1,0 +1,20 @@
+{
+  "pluginId": "com.keysight.n7744c",
+  "models": [ "N7744C", "N7745C" ],
+  "transport": "ScpiTcp",
+  "capabilities": {
+    "supportsZero": false,
+    "supportsWavelength": true,
+    "channelCount": 1
+  },
+  "commands": {
+    "readPower": "MEAS:POW?",
+    "setWavelength": "SENS:POW:WAV {value}NM",
+    "getWavelength": "SENS:POW:WAV?",
+    "reset": "*RST"
+  },
+  "response": {
+    "powerUnit": "dBm",
+    "numberFormat": "Invariant"
+  }
+}

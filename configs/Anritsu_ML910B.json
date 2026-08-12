@@ -1,0 +1,22 @@
+{
+  "pluginId": "com.anritsu.ml910b",
+  "models": [ "ML910B", "ML910C" ],
+  "transport": "ScpiVisa",
+  "capabilities": {
+    "supportsZero": true,
+    "supportsWavelength": true,
+    "channelCount": 1
+  },
+  "commands": {
+    "readPower": ":MEAS:POW?{channel}",
+    "setWavelength": ":SENS:POW:WAV {value}NM",
+    "getWavelength": ":SENS:POW:WAV?",
+    "setAveraging": ":SENS:POW:ATIM {value}",
+    "zero": ":SENS:POW:ZERO",
+    "reset": "*RST"
+  },
+  "response": {
+    "powerUnit": "dBm",
+    "numberFormat": "Invariant"
+  }
+}
